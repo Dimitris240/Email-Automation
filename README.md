@@ -22,5 +22,4 @@ A simple Python automation script that sends personalized emails from an Excel c
 
 Project:
  email_automation.py
- contacts.xlsx
  README.md
